@@ -24,11 +24,46 @@
   /* box-shadow: 7px 1px 17px -11px rgba(0, 0, 0, 0.75) inset;
   -webkit-box-shadow: 7px 1px 17px -11px rgba(0, 0, 0, 0.75) inset;
   -moz-box-shadow: 7px 1px 17px -11px rgba(0, 0, 0, 0.75) inset; */
+  animation-name: muncul;
+  animation-duration: 0.3s;
+}
+@keyframes muncul {
+  0% {
+    width: 0px;
+  }
+}
+.mundur {
+  grid-area: settings;
+  position: fixed;
+  right: 0;
+  width: 0px;
+  height: 100vh;
+  /* border-radius: 7px 0 0 7px; */
+  background-color: rgba(255, 255, 255, 0.8);
+  /* box-shadow: 7px 1px 17px -11px rgba(0, 0, 0, 0.75) inset;
+  -webkit-box-shadow: 7px 1px 17px -11px rgba(0, 0, 0, 0.75) inset;
+  -moz-box-shadow: 7px 1px 17px -11px rgba(0, 0, 0, 0.75) inset; */
+  animation-name: keluar;
+  animation-duration: 0.3s;
+}
+@keyframes keluar {
+  0% {
+    width: 270px;
+  }
 }
 .uhuk {
   grid-area: settings;
   width: 270px;
   height: 100%;
+  animation-name: muncul;
+  animation-duration: 0.3s;
+}
+.uhmundur {
+  grid-area: settings;
+  width: 0px;
+  height: 100%;
+  animation-name: keluar;
+  animation-duration: 0.3s;
 }
 header {
   grid-area: header;
